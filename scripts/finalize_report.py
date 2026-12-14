@@ -4,8 +4,8 @@ Usage: python3 finalize_report.py <report.docx> <report.pdf>
 
 docx-js writes the contents list as an empty TOC field, which only Word can fill in. This script
 renders the document with LibreOffice, finds the page on which each Heading 1/2 appears and writes
-those entries into the field's cached result, so the contents list shows in every viewer. Word
-still refreshes the field when the document is opened (updateFields is set in settings.xml).
+those entries into the field's cached result, so the contents list shows in every viewer. In Word,
+right-click the contents list and choose Update Field to refresh it after any edit.
 """
 import os
 import re

@@ -10,7 +10,7 @@ The assignment asks for 2 Excel forms and 1 energy audit report:
 |---|---|
 | `1_SEE6115-8115_Home Energy Audit Tool_COMPLETED.xlsx` | Part (1): the course's NELC Home Energy Audit Tool, completed for the room, washroom, kitchen and laundry. Also includes the Survey (68 tick-boxes, 15 answer boxes) and the NELC Questionnaire (9 tick-boxes) |
 | `2_EE-EAes2018 (V.0)_SEE6115-8115_COMPLETED.xls` | Part (2a): the official EMSD EE-EAes executive-summary form. Parts 1(A), 1(B)(I), 2 and 3 are completed; the CBSI and lift & escalator items are marked N/A. Its macros, tick-boxes and protection are unchanged, so **open it in Excel with macros enabled**: its sheets stay hidden otherwise |
-| `Home_Energy_Carbon_Audit_Report.docx` | Part (2) and (3): the energy audit report (64 pages) |
+| `Home_Energy_Carbon_Audit_Report.docx` | Part (2) and (3): the energy audit report (63 pages) |
 | `Home_Energy_Carbon_Audit_Report.pdf` | PDF copy of the report |
 | `Home_Energy_Carbon_Audit_Workbook.xlsx` | Calculation workbook behind every number: 16 sheets and 1,452 live formulas. Blue cells are inputs; assumed values are highlighted yellow |
 | `figures/` | The 15 charts used in the report |
